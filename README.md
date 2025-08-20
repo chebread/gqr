@@ -75,7 +75,7 @@ By default, the image will be saved in the current directory.
 
 ```shell
 # Save a QR code for a URL in the current directory
-> gqr "https://github.com" --save
+> gqr "https://github.com" --save / -s
 ...
 Saved file: qr_https_github.com.png
 ```
@@ -84,7 +84,7 @@ You can also specify a target directory. The directory must exist. Both space-se
 
 ```shell
 # Save the QR code to a specific directory
-> gqr "https://github.com" -s path/to/images
+> gqr "https://github.com" --save / -s path/to/images
 ...
 Saved file: path/to/images/qr_My_Data.png
 ```

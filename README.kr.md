@@ -85,7 +85,7 @@ Saved file: qr_https_github.com.png
 
 ```shell
 # QR 코드를 특정 디렉토리에 저장합니다.
-> gqr "https://github.com" -s path/to/images
+> gqr "https://github.com" --save / -s path/to/images
 ...
 Saved file: path/to/images/qr_My_Data.png
 ```
