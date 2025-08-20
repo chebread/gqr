@@ -109,7 +109,7 @@ Homebrew를 통해 `gqr` 을 설치할 수 있습니다.
 
 ```shell
 # 먼저, 저장소를 탭(tap)하세요.
-brew tap your-username/homebrew-tap
+brew tap chebread/gqr
 
 # 그런 다음, gqr을 설치하세요.
 brew install gqr

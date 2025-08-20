@@ -108,7 +108,7 @@ You can install `gqr` via Homebrew.
 
 ```shell
 # First, tap your repository
-brew tap your-username/homebrew-tap
+brew tap chebread/gqr
 
 # Then, install gqr
 brew install gqr
