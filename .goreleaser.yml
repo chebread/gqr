@@ -1,6 +1,8 @@
 builds:
   - env:
       - CGO_ENABLED=0
+    ldflags:
+      - -X 'main.ProgramVersion={{.Version}}'
     goos:
       - linux
       - windows
@@ -19,3 +21,17 @@ snapshot:
   name_template: "{{ incpatch .Version }}-next"
 changelog:
   disable: true
+brews:
+  -
+    repository:
+      owner: chebread
+      name: homebrew-gqr
+      branch: master
+      token: "{{ .Env.HOMEBREW_TAP_GITHUB_TOKEN }}"
+
+    homepage: "https://github.com/chebread/gqr"
+    description: "A dead simple currency tool for your terminal."
+    license: "MIT"
+
+    install: |
+      bin.install "gqr"
