@@ -1,6 +1,4 @@
 # gqr
-[[한국어](README.kr.md)]
-
 `gqr` is a program that can generate and save QR codes in the terminal.
 
 ## Table of Contents
@@ -137,4 +135,4 @@ Download the latest release for your system and replace your old executable file
 
 
 ## LICENSE
-MIT LICENSE &copy; 2025 Cha Haneum
+MIT LICENSE &copy; 2025-2026 Cha Haneum

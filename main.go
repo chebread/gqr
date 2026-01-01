@@ -110,14 +110,15 @@ func main() {
 					continue
 				}
 
+				// TODO: 이부분은 png/svg 이 두가지로 저장하게 하기.
 				filename := fmt.Sprintf("qr_%d.png", i+1) // OS는 파일 이름에 사용할 수 없는 특수 문자들을 정해두고 있기에, data를 파일 이름을 할 수 없음.
 				savePath := filepath.Join(outputDir, filename)
 				if err := qr.WriteFile(256, savePath); err != nil {
 					PrintfBoldRed("Error: Failed to save file '%s'\n", savePath)
 					continue
 				}
-
 				PrintfBoldCyan("Saved file: %s\n", savePath)
+
 			}
 		}
 		fmt.Println()
